@@ -1,4 +1,4 @@
 requests
 twilio
-aiohttp==3.6
+aiohttp==3.14.5
 fake-headers>=1.0.2
